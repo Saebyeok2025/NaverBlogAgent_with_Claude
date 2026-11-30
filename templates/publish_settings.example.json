@@ -1,0 +1,24 @@
+{
+  "blog_id": "[확인 필요: blog.naver.com/ 뒤의 아이디]",
+  "audience": "40·50대 직장인, 책으로 관계·마음을 돌아보고 싶은 사람",
+  "category": "투자가",
+  "naver_topic": "비즈니스·경제",
+  "visibility": "전체공개",
+  "allow": {
+    "comments": true,
+    "likes": true,
+    "search": true,
+    "blog_cafe_share": true,
+    "external_share": true,
+    "ccl": true
+  },
+  "default_tags": ["책추천", "책리뷰", "독서", "자기계발", "인간관계"],
+  "font": "[선택: 예) 나눔스퀘어]",
+  "divider_between_sections": true,
+  "publish_mode": "now",
+  "on_image_fail": "continue_without_image",
+  "ai_image_notice": "대화는 책을 읽으며 떠올린 예시이며, 이미지는 AI로 제작했습니다.",
+  "drafts_folder": "drafts",
+  "images_folder": "images",
+  "require_user_approval": true
+}

@@ -1,0 +1,9 @@
+# 개인 설정·작업물은 올리지 않습니다
+publish_settings.json
+topics.csv
+drafts/
+images/
+logs/*.csv
+!logs/publish_log.csv
+.env
+*.key
